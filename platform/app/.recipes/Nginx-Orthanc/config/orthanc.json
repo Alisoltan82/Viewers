@@ -11,7 +11,7 @@
 
   "MaximumHttpRequestSize": 10485760,
   "HttpServerEnabled": true,
-  
+
   "HttpPort": 8042,
   "HttpDescribeErrors": true,
 
@@ -41,9 +41,9 @@
   "RemoteAccessAllowed": true,
   "SslEnabled": false,
   "SslCertificate": "certificate.pem",
-  "AuthenticationEnabled": false,
+  "AuthenticationEnabled": true,
   "RegisteredUsers": {
-    "test": "test"
+    "Biogrid9": "JWeDheV1bU"
   },
   "DicomModalities": {},
   "DicomModalitiesInDatabase": false,
