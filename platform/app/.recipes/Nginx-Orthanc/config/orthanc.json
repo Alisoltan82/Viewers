@@ -8,9 +8,15 @@
   "LuaScripts": [],
   "Plugins": ["/usr/share/orthanc/plugins", "/usr/local/share/orthanc/plugins"],
   "ConcurrentJobs": 2,
+
+  "MaximumHttpRequestSize": 10485760,
   "HttpServerEnabled": true,
+  
   "HttpPort": 8042,
   "HttpDescribeErrors": true,
+
+  // "HttpServerMaxSize": 314572800,
+  
   "HttpCompressionEnabled": true,
   "HttpHeaders": {
     "Access-Control-Allow-Origin": "*",
@@ -116,7 +122,7 @@
     "UiOptions": {
       "EnableOpenInOhifViewer": false,
       "EnableOpenInOhifViewer3": true,
-      "OhifViewer3PublicRoot": "http://localhost/template?",
+      // "OhifViewer3PublicRoot": "http://localhost/template?",
 
       "ViewersOrdering": [
         "open-ohif-default",
@@ -124,31 +130,56 @@
         "open-ohif-seg"
       ],
 
+      // "CustomButtons": {
+      //   "study": [
+      //     {
+      //       "HttpMethod": "GET",
+      //       "Id": "open-ohif-default",
+      //       "Tooltip": "Open in OHIF Viewer",
+      //       "Icon": "bi bi-grid",
+      //       "Target": "_blank",
+      //       "Url": "http://localhost/template?StudyInstanceUIDs={StudyInstanceUID}"
+      //     },
+      //     {
+      //       "HttpMethod": "GET",
+      //       "Id": "open-ohif-3d",
+      //       "Tooltip": "3D Volume Rendering",
+      //       "Icon": "bi bi-bounding-box",
+      //       "Target": "_blank",
+      //       "Url": "http://localhost/template?hangingprotocolId=mprAnd3DVolumeViewport&StudyInstanceUIDs={StudyInstanceUID}"
+      //     },
+      //     {
+      //       "HttpMethod": "GET",
+      //       "Id": "open-ohif-seg",
+      //       "Tooltip": "Open in Segmentation Viewer",
+      //       "Icon": "bi bi-brush",
+      //       "Target": "_blank",
+      //       "Url": "http://localhost/segmentation?StudyInstanceUIDs={StudyInstanceUID}"
       "CustomButtons": {
-        "study": [
-          {
-            "HttpMethod": "GET",
-            "Id": "open-ohif-default",
-            "Tooltip": "Open in OHIF Viewer",
-            "Icon": "bi bi-grid",
-            "Target": "_blank",
-            "Url": "http://localhost/template?StudyInstanceUIDs={StudyInstanceUID}"
-          },
-          {
-            "HttpMethod": "GET",
-            "Id": "open-ohif-3d",
-            "Tooltip": "3D Volume Rendering",
-            "Icon": "bi bi-bounding-box",
-            "Target": "_blank",
-            "Url": "http://localhost/template?hangingprotocolId=mprAnd3DVolumeViewport&StudyInstanceUIDs={StudyInstanceUID}"
-          },
-          {
-            "HttpMethod": "GET",
-            "Id": "open-ohif-seg",
-            "Tooltip": "Open in Segmentation Viewer",
-            "Icon": "bi bi-brush",
-            "Target": "_blank",
-            "Url": "http://localhost/segmentation?StudyInstanceUIDs={StudyInstanceUID}"
+  "study": [
+    {
+      "HttpMethod": "GET",
+      "Id": "open-ohif-default",
+      "Tooltip": "Open in Bio-Grid Server",
+      "Icon": "bi bi-grid",
+      "Target": "_blank",
+      "Url": "http://35.232.61.211/template?StudyInstanceUIDs={StudyInstanceUID}"
+    },
+    {
+      "HttpMethod": "GET",
+      "Id": "open-ohif-3d",
+      "Tooltip": "3D Volume Rendering",
+      "Icon": "bi bi-bounding-box",
+      "Target": "_blank",
+      "Url": "http://35.232.61.211/viewer?hangingprotocolId=mprAnd3DVolumeViewport&StudyInstanceUIDs={StudyInstanceUID}"
+    },
+    {
+      "HttpMethod": "GET",
+      "Id": "open-ohif-seg",
+      "Tooltip": "Open in Segmentation Viewer",
+      "Icon": "bi bi-brush",
+      "Target": "_blank",
+      "Url": "http://35.232.61.211/segmentation?StudyInstanceUIDs={StudyInstanceUID}"
           }
         ]
       }

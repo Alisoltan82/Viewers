@@ -14,6 +14,11 @@ RUN apt-get update && apt-get install -y build-essential python3
 
 COPY ./ /usr/src/app/
 
+# #_____for cloud build___________
+# COPY dist/ /usr/share/nginx/html
+
+
+
 # Corrected Gio-Grid logo path
 # COPY platform/app/.recipes/Nginx-Orthanc/config/BioGrid_PNG_File-08.png /etc/orthanc/logo.png
 # COPY platform/app/.recipes/Nginx-Orthanc/config/BioGrid_logo_style.css /etc/orthanc/logo.css
