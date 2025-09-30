@@ -11,8 +11,9 @@ services:
       # Relative to context
       dockerfile: ./platform/app/.recipes/Nginx-Orthanc/dockerfile
     # image: webapp:latest
-    image: webapp-kubernetes:latest
-    container_name: ohif_orthanc
+    # image: webapp-kubernetes:latest
+    image: webapp-kubernetes-mm:latest
+    container_name: ohif_orthanc_mammo
     volumes:
       # Nginx config
       - ./config/nginx.conf:/etc/nginx/nginx.conf
@@ -51,6 +52,7 @@ services:
       # - ../../../../config/BioGrid_PNG_File-08.png:/orthanc/logo.png
       - ./config/BioGrid_PNG_File-08.png:/orthanc/logo.png
       - ./config/BioGrid_logo.css:/orthanc/logo.css
+      
       # Persist data
       - ./volumes/orthanc-db/:/var/lib/orthanc/db/
     restart: unless-stopped

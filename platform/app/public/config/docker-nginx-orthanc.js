@@ -78,6 +78,7 @@ window.config = {
         wadoUriRoot: '/wado',
         qidoRoot: '/pacs/dicom-web',
         wadoRoot: '/pacs/dicom-web',
+        stowRoot: '/pacs/dicom-web', // ✅ REQUIRED for file upload
         qidoSupportsIncludeField: false,
         imageRendering: 'wadors',
         thumbnailRendering: 'wadors',

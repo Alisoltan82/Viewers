@@ -159,3 +159,121 @@
 }
 
 
+
+// {
+//   "Name": "Orthanc inside Docker",
+//   "StorageDirectory": "/var/lib/orthanc/db",
+//   "IndexDirectory": "/var/lib/orthanc/db",
+//   "StorageCompression": true,
+//   "MaximumStorageSize": 1024,
+//   "MaximumPatientCount": 5,
+//   "LuaScripts": [],
+//   "Plugins": ["/usr/share/orthanc/plugins", "/usr/local/share/orthanc/plugins"],
+//   "ConcurrentJobs": 2,
+
+//   "HttpServerEnabled": true,
+//   "HttpPort": 8042,
+//   "HttpDescribeErrors": true,
+//   "HttpCompressionEnabled": true,
+//   "HttpHeaders": {
+//     "Access-Control-Allow-Origin": "*",
+//     "Access-Control-Allow-Methods": "GET, POST, OPTIONS , PUT, DELETE",
+//     "Access-Control-Allow-Headers": "*"
+//   },
+
+//   "DicomServerEnabled": true,
+//   "DicomAet": "ORTHANC",
+//   "DicomCheckCalledAet": false,
+//   "DicomPort": 4242,
+
+//   "DefaultEncoding": "Latin1",
+//   "DeflatedTransferSyntaxAccepted": true,
+//   "JpegTransferSyntaxAccepted": true,
+//   "Jpeg2000TransferSyntaxAccepted": true,
+//   "JpegLosslessTransferSyntaxAccepted": true,
+//   "JpipTransferSyntaxAccepted": true,
+//   "Mpeg2TransferSyntaxAccepted": true,
+//   "RleTransferSyntaxAccepted": true,
+//   "UnknownSopClassAccepted": false,
+//   "DicomScpTimeout": 30,
+
+//   "RemoteAccessAllowed": true,
+//   "SslEnabled": false,
+//   "SslCertificate": "certificate.pem",
+//   "AuthenticationEnabled": false,
+//   "RegisteredUsers": {
+//     "test": "test"
+//   },
+
+//   "DicomModalities": {},
+//   "DicomModalitiesInDatabase": false,
+//   "DicomAlwaysAllowEcho": true,
+//   "DicomAlwaysAllowStore": true,
+//   "DicomCheckModalityHost": false,
+//   "DicomScuTimeout": 10,
+
+//   "OrthancPeers": {},
+//   "OrthancPeersInDatabase": false,
+
+//   "HttpProxy": "",
+//   "HttpVerbose": false,
+//   "HttpTimeout": 10,
+//   "HttpsVerifyPeers": true,
+//   "HttpsCACertificates": "",
+
+//   "UserMetadata": {},
+//   "UserContentType": {},
+
+//   "StableAge": 60,
+//   "StrictAetComparison": false,
+//   "StoreMD5ForAttachments": true,
+//   "LimitFindResults": 0,
+//   "LimitFindInstances": 0,
+//   "LimitJobs": 10,
+//   "LogExportedResources": false,
+//   "KeepAlive": true,
+//   "TcpNoDelay": true,
+//   "HttpThreadsCount": 50,
+//   "StoreDicom": true,
+//   "DicomAssociationCloseDelay": 5,
+//   "QueryRetrieveSize": 10,
+//   "CaseSensitivePN": false,
+//   "LoadPrivateDictionary": true,
+//   "Dictionary": {},
+
+//   "SynchronousCMove": true,
+//   "JobsHistorySize": 10,
+//   "SaveJobs": true,
+
+//   "OverwriteInstances": false,
+//   "MediaArchiveSize": 1,
+//   "StorageAccessOnFind": "Never",
+//   "MetricsEnabled": true,
+
+//   "DicomWeb": {
+//     "Enable": true,
+//     "Root": "/dicom-web/",
+//     "EnableWado": true,
+//     "WadoRoot": "/wado",
+//     "Host": "0.0.0.0",
+//     "Ssl": false,
+//     "StowMaxInstances": 10,
+//     "StowMaxSize": 10,
+//     "QidoCaseSensitive": false,
+//     "OhifViewerPublicUrl": "http://localhost/?"
+//   },
+
+//   "OrthancExplorer2": {
+//     "Enable": true,
+//     "Root": "/ui/",
+//     "IsDefaultOrthancUI": true,
+//     "Theme": "light",
+//     "CustomLogoPath": "/orthanc/logo.png",
+//     "CustomLogoCssPath": "/orthanc/logo.css",
+//     "UiOptions": {
+//       "EnableOpenInOhifViewer": false,
+//       "EnableOpenInOhifViewer3": true,
+//       "OhifViewer3PublicRoot": "http://localhost/template?"
+//     }
+//   }
+// }
