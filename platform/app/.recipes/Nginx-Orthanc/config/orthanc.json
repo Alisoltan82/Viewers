@@ -132,7 +132,8 @@
             "Tooltip": "Open in OHIF Viewer",
             "Icon": "bi bi-grid",
             "Target": "_blank",
-            "Url": "http://localhost/template?StudyInstanceUIDs={StudyInstanceUID}"
+            // "Url": "http://localhost/template?StudyInstanceUIDs={StudyInstanceUID}"
+            "Url": "http://localhost/mammo?StudyInstanceUIDs={StudyInstanceUID}"
           },
           {
             "HttpMethod": "GET",

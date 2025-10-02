@@ -123,7 +123,8 @@ function initI18n(
         },
         detection,
         react: {
-          wait: true,
+          // wait: true,
+          useSuspense: false,
         },
       });
   }

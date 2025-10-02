@@ -162,7 +162,8 @@ function modeFactory({ modeConfiguration }) {
       },
     ],
     extensions: extensionDependencies,
-    hangingProtocol: 'default',
+    // hangingProtocol: 'default',
+    hangingProtocol: modeConfiguration?.hangingProtocol || 'default',
     sopClassHandlers: [
       dicomvideo.sopClassHandler,
       ohif.sopClassHandler,

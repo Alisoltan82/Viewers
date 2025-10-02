@@ -12,7 +12,7 @@ services:
       dockerfile: ./platform/app/.recipes/Nginx-Orthanc/dockerfile
     # image: webapp:latest
     # image: webapp-kubernetes:latest
-    image: webapp-kubernetes-mm:latest
+    image: webapp-kubernetes-mm:001
     container_name: ohif_orthanc_mammo
     volumes:
       # Nginx config
